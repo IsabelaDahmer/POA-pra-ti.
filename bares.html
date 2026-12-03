@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POA PRA TI | Bares</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body data-page="bares">
+
+    <header class="cabecalho">
+        <a href="index.html" class="logo">
+    <img src="imagens/logo.png" alt="Logo POA PRA TI">
+    POA PRA TI<span>.</span>
+</a>
+
+        <nav class="menu">
+            <a href="index.html">Início</a>
+            <a href="restaurantes.html">Restaurantes</a>
+            <a href="bares.html" class="ativo">Bares</a>
+            <a href="eventos.html">Eventos</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero hero-bares">
+            <div class="hero-conteudo">
+                <span class="etiqueta">POA PRA TI / ENCONTROS</span>
+                <h1>Encontre teu próximo<br>ponto de encontro<span>.</span></h1>
+                <p>
+                    Explore ambientes, música e espaços para aproveitar
+                    momentos diferentes em Porto Alegre.
+                </p>
+            </div>
+        </section>
+
+        <section class="pagina-listagem">
+
+            <div class="titulo-secao">
+                <span class="etiqueta">EXPLORE</span>
+                <h2>Bares</h2>
+                <p>Descubra espaços e ambientes pela cidade.</p>
+            </div>
+
+            <div class="filtros">
+
+                <input type="text" id="pesquisa"
+                    placeholder="Pesquisar bar...">
+
+<select id="bairro">
+    <option value="">Todos os bairros</option>
+    <option value="Centro Histórico">Centro Histórico</option>
+    <option value="Moinhos de Vento">Moinhos de Vento</option>
+    <option value="Independência">Independência</option>
+    <option value="Farrapos">Farrapos</option>
+    <option value="Cidade Baixa">Cidade Baixa</option>
+</select>
+
+<select id="preco">
+    <option value="">Todas as faixas de preço</option>
+    <option value="1">Até R$ 50</option>
+    <option value="2">R$ 51 a R$ 100</option>
+    <option value="3">Acima de R$ 100</option>
+</select>
+
+<select id="estilo">
+    <option value="">Todos os estilos</option>
+    <option value="Musical">Musical</option>
+    <option value="Temático">Temático</option>
+    <option value="Descontraído">Descontraído</option>
+    <option value="Gastronômico">Gastronômico</option>
+</select>
+
+            </div>
+
+            <div class="resultado">
+                <span id="contador">0 bares encontrados</span>
+                <button id="limpar">Limpar filtros</button>
+            </div>
+
+            <div class="grade-lugares" id="lista-lugares"></div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <a href="index.html" class="logo">POA PRA TI<span>.</span></a>
+        <p>Descubra Porto Alegre do teu jeito.</p>
+        <span>© 2026 POA PRA TI</span>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
